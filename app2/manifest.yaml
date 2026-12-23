@@ -50,7 +50,7 @@ metadata:
 spec:
   ingressClassName: alb
   rules:
-  - host: "app2.daws92s.store" # Rule
+  - host: "app2.siva97s.store" # Rule
     http: # Listener
       paths:
       - pathType: Prefix
